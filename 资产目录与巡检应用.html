@@ -154,7 +154,7 @@ const esc = (v)=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>'
 
 $('#loginBtn').onclick=()=>{
   const u=$('#user').value.trim(), p=$('#pwd').value;
-  if(u==='demo' && p==='20261015'){$('#login').style.display='none';$('#app').style.display='block';sessionStorage.setItem('dqlogin','1');}
+  if(u==='demo' && p==='20261015'){$('#loginErr').textContent='';$('#login').style.display='none';$('#app').style.display='block';sessionStorage.setItem('dqlogin','1');}
   else{$('#loginErr').textContent='用户名或密码错误，请重试。';}
 };
 $('#pwd').addEventListener('keydown',e=>{if(e.key==='Enter')$('#loginBtn').click()});
