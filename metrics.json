@@ -310,8 +310,8 @@
     }
   ],
   "facts": {
-    "multi_line_orders": 250,
-    "max_lines": 2,
+    "multi_line_orders": 6435,
+    "max_lines": 4,
     "duplicate_groups": 250,
     "duplicate_redundant": 250,
     "channel_raw": {
