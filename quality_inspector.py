@@ -633,8 +633,8 @@ def main() -> None:
         reconciliation=dict(summary=dict(summary), by_type=recon_summary),
         sensitivity=s1["sensitivity"],
         facts=dict(
-            multi_line_orders=sum(1 for v in ctx1["key_count"].values() if v > 1),
-            max_lines=max(ctx1["key_count"].values()),
+            multi_line_orders=sum(1 for v in Counter(r["order_id"] for r in ctx1["orders"]).values() if v > 1),
+            max_lines=max(Counter(r["order_id"] for r in ctx1["orders"]).values()),
             duplicate_groups=sum(1 for v in ctx1["key_count"].values() if v > 1),
             duplicate_redundant=len(ctx1["dup_redundant"]),
             channel_raw=dict(Counter(r["channel"] for r in ctx1["orders"])),
