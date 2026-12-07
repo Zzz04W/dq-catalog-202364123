@@ -1,0 +1,32 @@
+﻿表名,字段名,数据类型,是否必填,示例值,来源系统,技术说明
+products,product_id,文本,是,P0001,商品中心,商品主键
+products,product_name,文本,是,静音落地扇,商品中心,商品名称
+products,category,文本,是,家用电器,商品中心,品类枚举未做标准化
+products,unit_price,数值,是,299.00,商品中心,元
+products,cost_price,数值,是,168.50,商品中心,元
+products,status,文本,是,在售,商品中心,枚举值
+products,created_at,日期,是,2023-05-12,商品中心,YYYY-MM-DD
+products,updated_at,日期,是,2024-03-08,商品中心,YYYY-MM-DD
+customers,customer_id,文本,是,C00001,CRM,客户主键
+customers,customer_name,文本,是,王伟,CRM,虚构姓名
+customers,gender,文本,否,男,CRM,枚举值
+customers,phone,文本,否,13800138000,CRM,可能为空或长度异常
+customers,email,文本,否,user1@example.com,CRM,可能为空或格式异常
+customers,city,文本,否,杭州,CRM,可能为空
+customers,register_date,文本,是,2024/3/5,CRM,日期格式未统一
+customers,member_level,文本,否,金卡,CRM,枚举值
+customers,birthday,文本,否,1990年5月1日,CRM,日期格式未统一
+orders,order_id,文本,是,O202500001,交易系统,订单号；同一订单可有多行
+orders,line_no,整数,是,1,交易系统,订单行号
+orders,order_date,文本,是,2025-06-18,交易系统,日期格式未统一
+orders,customer_id,文本,否,C00001,交易系统,可能为空
+orders,product_id,文本,是,P0001,交易系统,应与商品主表关联
+orders,quantity,整数,是,2,交易系统,件
+orders,unit_price,数值,是,299.00,交易系统,元
+orders,discount_rate,数值,是,0.10,交易系统,小数；0.10 表示 10%
+orders,pay_amount,数值,是,538.20,交易系统,元
+orders,cost_amount,数值,否,337.00,交易系统,元；可能为空
+orders,channel,文本,是,线上,交易系统,枚举值未统一
+orders,store_id,文本,否,S01,交易系统,线上订单可能为空
+orders,order_status,文本,是,已完成,交易系统,枚举值
+orders,created_at,日期时间,是,2025-06-18 14:22:31,交易系统,YYYY-MM-DD HH:MM:SS
